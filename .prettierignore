@@ -1,0 +1,14 @@
+node_modules
+.expo
+.turbo
+dist
+build
+web-build
+coverage
+pnpm-lock.yaml
+*.lock
+.git
+ios/Pods
+android/build
+android/.gradle
+android/app/build
